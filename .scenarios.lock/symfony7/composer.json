@@ -25,7 +25,7 @@
     "require": {
         "symfony/config": "^7.0",
         "php": ">=8.2",
-        "behat/behat": "^3.0.5||^4.0@alpha",
+        "behat/behat": "^3.0.5||^4.0",
         "robertfausk/mink-panther-driver": "^1.0",
         "friends-of-behat/mink-extension": "^2.3.0||v3.0.0-ALPHA.1"
     },
@@ -48,7 +48,7 @@
     },
     "config": {
         "platform": {
-            "php": "8.2.0"
+            "php": "8.2.36"
         },
         "sort-packages": true,
         "allow-plugins": {
