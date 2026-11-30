@@ -24,6 +24,7 @@ Symfony Panther extension for Behat
 | 8.3 | ✅ | ✅ | ✅ | ❌ |
 | 8.4 | ✅ | ✅ | ✅ | ✅ |
 | 8.5 | ✅ | ✅ | ✅ | ✅ |
+| 8.6 | ✅ | ✅ | ✅ | ✅ |
 
 ## Install
 
@@ -342,11 +343,15 @@ See the [CHANGELOG](CHANGELOG.md) for a list of changes between versions.
 
 ## Development
 
-Start docker-compose with php version of your choice. At the moment the following php versions can be used with docker-compose: `php8.2`, `php8.3`, `php8.4` and `php8.5`.
+Start docker-compose with php version of your choice. At the moment the following php versions can be used with docker-compose: `php8.2`, `php8.3`, `php8.4`, `php8.5` and `php8.6`.
 
 E.g. you can start a container like this:
 
-    docker-compose up php8.2
+    docker-compose up php8.5
+
+...or create container new with:
+
+    docker-compose build --pull php8.5
 
 To run tests locally you need:
 - Docker & Docker Compose
@@ -359,7 +364,7 @@ Upgrade scenario lock files:
 
 Run phpunit tests:
 
-    docker-compose run php8.2 vendor/bin/phpunit
+    docker-compose run php8.5 vendor/bin/phpunit
 
 If you want to start up all containers at once and keep them running in background then run the following:
 ```
