@@ -70,7 +70,7 @@ jobs:
         run: chrome --version
 
       - name: Setup Chromedriver
-        uses: nanasess/setup-chromedriver@v2
+        uses: nanasess/setup-chromedriver@v3
 
       - name: Run unit tests
         run: vendor/bin/phpunit
